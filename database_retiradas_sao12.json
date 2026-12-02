@@ -3951,17 +3951,22 @@
       "email_base_origem": "",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "",
-      "status": "NOVO / SEM CONTATO",
+      "status": "AGUARDANDO RETORNO DO CLIENTE",
       "data_ultimo_status": "2026-12-02",
       "data_prevista_retirada": "",
       "data_finalizacao": "",
       "criado_em": "2026-12-02 14:42:19",
-      "atualizado_em": "2026-12-02 14:42:19",
+      "atualizado_em": "2026-12-02 14:49:50",
       "historico": [
         {
           "data_hora": "2026-12-02 14:42:19",
           "acao": "Nova carga cadastrada",
           "detalhes": ""
+        },
+        {
+          "data_hora": "2026-12-02 14:49:50",
+          "acao": "Alteração salva na tabela",
+          "detalhes": "Status: NOVO / SEM CONTATO → AGUARDANDO RETORNO DO CLIENTE"
         }
       ]
     },
@@ -3976,17 +3981,22 @@
       "email_base_origem": "",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "",
-      "status": "NOVO / SEM CONTATO",
+      "status": "AGUARDANDO RETORNO DO CLIENTE",
       "data_ultimo_status": "2026-12-02",
       "data_prevista_retirada": "",
       "data_finalizacao": "",
       "criado_em": "2026-12-02 14:42:52",
-      "atualizado_em": "2026-12-02 14:42:52",
+      "atualizado_em": "2026-12-02 14:49:50",
       "historico": [
         {
           "data_hora": "2026-12-02 14:42:52",
           "acao": "Nova carga cadastrada",
           "detalhes": ""
+        },
+        {
+          "data_hora": "2026-12-02 14:49:50",
+          "acao": "Alteração salva na tabela",
+          "detalhes": "Status: NOVO / SEM CONTATO → AGUARDANDO RETORNO DO CLIENTE"
         }
       ]
     },
@@ -4001,17 +4011,22 @@
       "email_base_origem": "",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "",
-      "status": "NOVO / SEM CONTATO",
+      "status": "AGUARDANDO RETORNO DO CLIENTE",
       "data_ultimo_status": "2026-12-02",
       "data_prevista_retirada": "",
       "data_finalizacao": "",
       "criado_em": "2026-12-02 14:44:13",
-      "atualizado_em": "2026-12-02 14:44:13",
+      "atualizado_em": "2026-12-02 14:49:50",
       "historico": [
         {
           "data_hora": "2026-12-02 14:44:13",
           "acao": "Nova carga cadastrada",
           "detalhes": ""
+        },
+        {
+          "data_hora": "2026-12-02 14:49:50",
+          "acao": "Alteração salva na tabela",
+          "detalhes": "Status: NOVO / SEM CONTATO → AGUARDANDO RETORNO DO CLIENTE"
         }
       ]
     },
@@ -4026,20 +4041,25 @@
       "email_base_origem": "",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "",
-      "status": "NOVO / SEM CONTATO",
+      "status": "AGUARDANDO RETORNO DO CLIENTE",
       "data_ultimo_status": "2026-12-02",
       "data_prevista_retirada": "",
       "data_finalizacao": "",
       "criado_em": "2026-12-02 14:45:12",
-      "atualizado_em": "2026-12-02 14:45:12",
+      "atualizado_em": "2026-12-02 14:49:50",
       "historico": [
         {
           "data_hora": "2026-12-02 14:45:12",
           "acao": "Nova carga cadastrada",
           "detalhes": ""
+        },
+        {
+          "data_hora": "2026-12-02 14:49:50",
+          "acao": "Alteração salva na tabela",
+          "detalhes": "Status: NOVO / SEM CONTATO → AGUARDANDO RETORNO DO CLIENTE"
         }
       ]
     }
   ],
-  "ultima_atualizacao": "2026-12-02 14:49:48"
+  "ultima_atualizacao": "2026-12-02 14:49:50"
 }
