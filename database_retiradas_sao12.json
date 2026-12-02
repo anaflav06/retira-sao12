@@ -3939,7 +3939,32 @@
           "detalhes": "Status: NOVO / SEM CONTATO → AGUARDANDO RETORNO DO CLIENTE"
         }
       ]
+    },
+    {
+      "id": "41412794-aff4-4b87-8614-dd06d8572dea",
+      "data_chegada": "2026-12-02",
+      "awb": "58812880",
+      "telefone_remetente": "(82) 9371-7536",
+      "telefone_unidade_origem": "(82) 9371-7536",
+      "email_remetente": "",
+      "email_destinatario": "",
+      "email_base_origem": "",
+      "responsavel": "PAULO HENRIQUE",
+      "observacao": "",
+      "status": "NOVO / SEM CONTATO",
+      "data_ultimo_status": "2026-12-02",
+      "data_prevista_retirada": "",
+      "data_finalizacao": "",
+      "criado_em": "2026-12-02 14:42:19",
+      "atualizado_em": "2026-12-02 14:42:19",
+      "historico": [
+        {
+          "data_hora": "2026-12-02 14:42:19",
+          "acao": "Nova carga cadastrada",
+          "detalhes": ""
+        }
+      ]
     }
   ],
-  "ultima_atualizacao": "2026-12-02 14:42:17"
+  "ultima_atualizacao": "2026-12-02 14:42:19"
 }
