@@ -3571,12 +3571,12 @@
       "email_base_origem": "NVTF1@AZULCARGO.COM.BR",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "Aguardando nova data de retirada",
-      "status": "RETIRADA PROGRAMADA",
-      "data_ultimo_status": "2026-11-27",
+      "status": "RETIRADO",
+      "data_ultimo_status": "2026-12-02",
       "data_prevista_retirada": "",
-      "data_finalizacao": "",
+      "data_finalizacao": "2026-12-02",
       "criado_em": "2026-11-16 12:29:43",
-      "atualizado_em": "2026-12-02 14:54:03",
+      "atualizado_em": "2026-12-02 16:04:22",
       "historico": [
         {
           "data_hora": "2026-11-16 12:29:43",
@@ -3597,6 +3597,11 @@
           "data_hora": "2026-12-02 14:54:03",
           "acao": "Alteração salva na tabela",
           "detalhes": "Observação anterior: 29/11 | Nova: Aguardando nova data de retirada"
+        },
+        {
+          "data_hora": "2026-12-02 16:04:22",
+          "acao": "Carga encerrada",
+          "detalhes": "Status: RETIRADA PROGRAMADA → RETIRADO"
         }
       ]
     },
@@ -4101,5 +4106,5 @@
       ]
     }
   ],
-  "ultima_atualizacao": "2026-12-02 16:04:20"
+  "ultima_atualizacao": "2026-12-02 16:04:22"
 }
