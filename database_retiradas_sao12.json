@@ -3576,7 +3576,7 @@
       "data_prevista_retirada": "",
       "data_finalizacao": "2026-12-02",
       "criado_em": "2026-11-16 12:29:43",
-      "atualizado_em": "2026-12-02 16:04:22",
+      "atualizado_em": "2026-12-02 16:04:24",
       "historico": [
         {
           "data_hora": "2026-11-16 12:29:43",
@@ -3602,6 +3602,11 @@
           "data_hora": "2026-12-02 16:04:22",
           "acao": "Carga encerrada",
           "detalhes": "Status: RETIRADA PROGRAMADA → RETIRADO"
+        },
+        {
+          "data_hora": "2026-12-02 16:04:24",
+          "acao": "Carga encerrada",
+          "detalhes": "Status: RETIRADO → RETIRADO"
         }
       ]
     },
@@ -4106,5 +4111,5 @@
       ]
     }
   ],
-  "ultima_atualizacao": "2026-12-02 16:04:22"
+  "ultima_atualizacao": "2026-12-02 16:04:24"
 }
