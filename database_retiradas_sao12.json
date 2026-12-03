@@ -4119,7 +4119,32 @@
           "detalhes": "Status: NOVO / SEM CONTATO → AGUARDANDO RETORNO DO CLIENTE"
         }
       ]
+    },
+    {
+      "id": "e6d2d7a6-95a8-407b-a0c6-673ca79a19f0",
+      "data_chegada": "2026-12-03",
+      "awb": "81153063",
+      "telefone_remetente": "4130884415",
+      "telefone_unidade_origem": "4130884415",
+      "email_remetente": "",
+      "email_destinatario": "",
+      "email_base_origem": "",
+      "responsavel": "PAULO HENRIQUE",
+      "observacao": "",
+      "status": "NOVO / SEM CONTATO",
+      "data_ultimo_status": "2026-12-03",
+      "data_prevista_retirada": "",
+      "data_finalizacao": "",
+      "criado_em": "2026-12-03 12:15:03",
+      "atualizado_em": "2026-12-03 12:15:03",
+      "historico": [
+        {
+          "data_hora": "2026-12-03 12:15:03",
+          "acao": "Nova carga cadastrada",
+          "detalhes": ""
+        }
+      ]
     }
   ],
-  "ultima_atualizacao": "2026-12-03 12:15:01"
+  "ultima_atualizacao": "2026-12-03 12:15:03"
 }
