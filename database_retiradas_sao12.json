@@ -3936,12 +3936,12 @@
       "email_base_origem": "",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "03/12",
-      "status": "RETIRADA PROGRAMADA",
-      "data_ultimo_status": "2026-12-02",
+      "status": "RETIRADO",
+      "data_ultimo_status": "2026-12-03",
       "data_prevista_retirada": "",
-      "data_finalizacao": "",
+      "data_finalizacao": "2026-12-03",
       "criado_em": "2026-11-30 12:17:44",
-      "atualizado_em": "2026-12-02 15:02:20",
+      "atualizado_em": "2026-12-03 14:55:38",
       "historico": [
         {
           "data_hora": "2026-11-30 12:17:44",
@@ -3957,6 +3957,11 @@
           "data_hora": "2026-12-02 15:02:20",
           "acao": "Alteração salva na tabela",
           "detalhes": "Status: AGUARDANDO RETORNO DO CLIENTE → RETIRADA PROGRAMADA; Observação anterior: - | Nova: 03/12"
+        },
+        {
+          "data_hora": "2026-12-03 14:55:38",
+          "acao": "Carga encerrada",
+          "detalhes": "Status: RETIRADA PROGRAMADA → RETIRADO"
         }
       ]
     },
@@ -4156,5 +4161,5 @@
       ]
     }
   ],
-  "ultima_atualizacao": "2026-12-03 14:55:36"
+  "ultima_atualizacao": "2026-12-03 14:55:38"
 }
