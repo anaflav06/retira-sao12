@@ -4181,20 +4181,25 @@
       "email_base_origem": "",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "",
-      "status": "NOVO / SEM CONTATO",
+      "status": "CLIENTE AVISADO",
       "data_ultimo_status": "2026-12-11",
       "data_prevista_retirada": "",
       "data_finalizacao": "",
       "criado_em": "2026-12-11 12:11:21",
-      "atualizado_em": "2026-12-11 12:11:21",
+      "atualizado_em": "2026-12-11 12:16:25",
       "historico": [
         {
           "data_hora": "2026-12-11 12:11:21",
           "acao": "Nova carga cadastrada",
           "detalhes": ""
+        },
+        {
+          "data_hora": "2026-12-11 12:16:25",
+          "acao": "Alteração salva na tabela",
+          "detalhes": "Status: NOVO / SEM CONTATO → CLIENTE AVISADO"
         }
       ]
     }
   ],
-  "ultima_atualizacao": "2026-12-11 12:16:23"
+  "ultima_atualizacao": "2026-12-11 12:16:25"
 }
