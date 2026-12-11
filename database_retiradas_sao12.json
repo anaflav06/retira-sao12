@@ -4169,7 +4169,32 @@
           "detalhes": "Status: NOVO / SEM CONTATO → RETIRADO"
         }
       ]
+    },
+    {
+      "id": "989e1de5-48d2-40e9-9f42-db9ca37364e8",
+      "data_chegada": "2026-12-11",
+      "awb": "62490131",
+      "telefone_remetente": "7536257666",
+      "telefone_unidade_origem": "",
+      "email_remetente": "",
+      "email_destinatario": "",
+      "email_base_origem": "",
+      "responsavel": "PAULO HENRIQUE",
+      "observacao": "",
+      "status": "NOVO / SEM CONTATO",
+      "data_ultimo_status": "2026-12-11",
+      "data_prevista_retirada": "",
+      "data_finalizacao": "",
+      "criado_em": "2026-12-11 12:11:21",
+      "atualizado_em": "2026-12-11 12:11:21",
+      "historico": [
+        {
+          "data_hora": "2026-12-11 12:11:21",
+          "acao": "Nova carga cadastrada",
+          "detalhes": ""
+        }
+      ]
     }
   ],
-  "ultima_atualizacao": "2026-12-11 12:11:20"
+  "ultima_atualizacao": "2026-12-11 12:11:22"
 }
