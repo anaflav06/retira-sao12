@@ -4204,7 +4204,32 @@
           "detalhes": "Status: CLIENTE AVISADO → RETIRADO"
         }
       ]
+    },
+    {
+      "id": "348f66de-47d2-44be-9f56-75072c1d2b5f",
+      "data_chegada": "2026-12-15",
+      "awb": "63639015",
+      "telefone_remetente": "1140038399",
+      "telefone_unidade_origem": "1140038399",
+      "email_remetente": "",
+      "email_destinatario": "",
+      "email_base_origem": "",
+      "responsavel": "PAULO HENRIQUE",
+      "observacao": "",
+      "status": "NOVO / SEM CONTATO",
+      "data_ultimo_status": "2026-12-15",
+      "data_prevista_retirada": "",
+      "data_finalizacao": "",
+      "criado_em": "2026-12-15 12:19:55",
+      "atualizado_em": "2026-12-15 12:19:55",
+      "historico": [
+        {
+          "data_hora": "2026-12-15 12:19:55",
+          "acao": "Nova carga cadastrada",
+          "detalhes": ""
+        }
+      ]
     }
   ],
-  "ultima_atualizacao": "2026-12-15 12:19:53"
+  "ultima_atualizacao": "2026-12-15 12:19:55"
 }
