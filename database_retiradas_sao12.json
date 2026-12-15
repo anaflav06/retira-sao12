@@ -4229,7 +4229,32 @@
           "detalhes": ""
         }
       ]
+    },
+    {
+      "id": "07ca21ae-d6c2-4255-be8c-7e81c7ae90f4",
+      "data_chegada": "2026-12-15",
+      "awb": "06413142",
+      "telefone_remetente": "04773431780",
+      "telefone_unidade_origem": "4730374550",
+      "email_remetente": "",
+      "email_destinatario": "",
+      "email_base_origem": "",
+      "responsavel": "PAULO HENRIQUE",
+      "observacao": "",
+      "status": "NOVO / SEM CONTATO",
+      "data_ultimo_status": "2026-12-15",
+      "data_prevista_retirada": "",
+      "data_finalizacao": "",
+      "criado_em": "2026-12-15 12:20:39",
+      "atualizado_em": "2026-12-15 12:20:39",
+      "historico": [
+        {
+          "data_hora": "2026-12-15 12:20:39",
+          "acao": "Nova carga cadastrada",
+          "detalhes": ""
+        }
+      ]
     }
   ],
-  "ultima_atualizacao": "2026-12-15 12:20:37"
+  "ultima_atualizacao": "2026-12-15 12:20:39"
 }
