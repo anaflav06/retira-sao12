@@ -4181,12 +4181,12 @@
       "email_base_origem": "",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "",
-      "status": "CLIENTE AVISADO",
-      "data_ultimo_status": "2026-12-11",
+      "status": "RETIRADO",
+      "data_ultimo_status": "2026-12-15",
       "data_prevista_retirada": "",
-      "data_finalizacao": "",
+      "data_finalizacao": "2026-12-15",
       "criado_em": "2026-12-11 12:11:21",
-      "atualizado_em": "2026-12-11 12:16:25",
+      "atualizado_em": "2026-12-15 12:19:14",
       "historico": [
         {
           "data_hora": "2026-12-11 12:11:21",
@@ -4197,9 +4197,14 @@
           "data_hora": "2026-12-11 12:16:25",
           "acao": "Alteração salva na tabela",
           "detalhes": "Status: NOVO / SEM CONTATO → CLIENTE AVISADO"
+        },
+        {
+          "data_hora": "2026-12-15 12:19:14",
+          "acao": "Carga encerrada",
+          "detalhes": "Status: CLIENTE AVISADO → RETIRADO"
         }
       ]
     }
   ],
-  "ultima_atualizacao": "2026-12-15 12:19:12"
+  "ultima_atualizacao": "2026-12-15 12:19:14"
 }
