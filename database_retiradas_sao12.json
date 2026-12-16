@@ -4254,7 +4254,32 @@
           "detalhes": ""
         }
       ]
+    },
+    {
+      "id": "2836301a-d170-4817-9eb3-13ee56e0b76b",
+      "data_chegada": "2026-12-16",
+      "awb": "16620833",
+      "telefone_remetente": "11917604698",
+      "telefone_unidade_origem": "",
+      "email_remetente": "",
+      "email_destinatario": "",
+      "email_base_origem": "CWB03@AZULCARGOEXPRESS.COM.BR",
+      "responsavel": "PAULO HENRIQUE",
+      "observacao": "",
+      "status": "NOVO / SEM CONTATO",
+      "data_ultimo_status": "2026-12-16",
+      "data_prevista_retirada": "",
+      "data_finalizacao": "",
+      "criado_em": "2026-12-16 19:57:42",
+      "atualizado_em": "2026-12-16 19:57:42",
+      "historico": [
+        {
+          "data_hora": "2026-12-16 19:57:42",
+          "acao": "Nova carga cadastrada",
+          "detalhes": ""
+        }
+      ]
     }
   ],
-  "ultima_atualizacao": "2026-12-16 19:57:41"
+  "ultima_atualizacao": "2026-12-16 19:57:42"
 }
