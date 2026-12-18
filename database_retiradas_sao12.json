@@ -4216,17 +4216,22 @@
       "email_base_origem": "",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "",
-      "status": "NOVO / SEM CONTATO",
-      "data_ultimo_status": "2026-12-15",
+      "status": "RETIRADO",
+      "data_ultimo_status": "2026-12-18",
       "data_prevista_retirada": "",
-      "data_finalizacao": "",
+      "data_finalizacao": "2026-12-18",
       "criado_em": "2026-12-15 12:19:55",
-      "atualizado_em": "2026-12-15 12:19:55",
+      "atualizado_em": "2026-12-18 13:05:59",
       "historico": [
         {
           "data_hora": "2026-12-15 12:19:55",
           "acao": "Nova carga cadastrada",
           "detalhes": ""
+        },
+        {
+          "data_hora": "2026-12-18 13:05:59",
+          "acao": "Carga encerrada",
+          "detalhes": "Status: NOVO / SEM CONTATO → RETIRADO"
         }
       ]
     },
@@ -4281,5 +4286,5 @@
       ]
     }
   ],
-  "ultima_atualizacao": "2026-12-18 13:05:58"
+  "ultima_atualizacao": "2026-12-18 13:05:59"
 }
