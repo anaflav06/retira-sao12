@@ -4289,7 +4289,32 @@
           "detalhes": "Status: NOVO / SEM CONTATO → RETIRADO"
         }
       ]
+    },
+    {
+      "id": "f5abf7c2-30c1-436d-bf26-a61fc6d3d8b6",
+      "data_chegada": "2026-12-18",
+      "awb": "82919141",
+      "telefone_remetente": "4933343434",
+      "telefone_unidade_origem": "",
+      "email_remetente": "",
+      "email_destinatario": "",
+      "email_base_origem": "",
+      "responsavel": "PAULO HENRIQUE",
+      "observacao": "",
+      "status": "NOVO / SEM CONTATO",
+      "data_ultimo_status": "2026-12-18",
+      "data_prevista_retirada": "",
+      "data_finalizacao": "",
+      "criado_em": "2026-12-18 13:06:59",
+      "atualizado_em": "2026-12-18 13:06:59",
+      "historico": [
+        {
+          "data_hora": "2026-12-18 13:06:59",
+          "acao": "Nova carga cadastrada",
+          "detalhes": ""
+        }
+      ]
     }
   ],
-  "ultima_atualizacao": "2026-12-18 13:06:57"
+  "ultima_atualizacao": "2026-12-18 13:06:59"
 }
