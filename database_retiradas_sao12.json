@@ -4246,17 +4246,22 @@
       "email_base_origem": "",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "",
-      "status": "NOVO / SEM CONTATO",
-      "data_ultimo_status": "2026-12-15",
+      "status": "CLIENTE AVISADO",
+      "data_ultimo_status": "2026-12-21",
       "data_prevista_retirada": "",
       "data_finalizacao": "",
       "criado_em": "2026-12-15 12:20:39",
-      "atualizado_em": "2026-12-15 12:20:39",
+      "atualizado_em": "2026-12-21 12:14:59",
       "historico": [
         {
           "data_hora": "2026-12-15 12:20:39",
           "acao": "Nova carga cadastrada",
           "detalhes": ""
+        },
+        {
+          "data_hora": "2026-12-21 12:14:59",
+          "acao": "Alteração salva na tabela",
+          "detalhes": "Status: NOVO / SEM CONTATO → CLIENTE AVISADO"
         }
       ]
     },
@@ -4341,5 +4346,5 @@
       ]
     }
   ],
-  "ultima_atualizacao": "2026-12-21 12:14:57"
+  "ultima_atualizacao": "2026-12-21 12:14:59"
 }
