@@ -4354,7 +4354,32 @@
           "detalhes": "Status: NOVO / SEM CONTATO → RETIRADO"
         }
       ]
+    },
+    {
+      "id": "ea73ba10-9ffb-4a06-a230-6831b1764199",
+      "data_chegada": "2026-12-21",
+      "awb": "81772412",
+      "telefone_remetente": "84999517011",
+      "telefone_unidade_origem": "",
+      "email_remetente": "QKK01@AZULCARGO.COM.BR",
+      "email_destinatario": "",
+      "email_base_origem": "QKK01@AZULCARGO.COM.BR",
+      "responsavel": "PAULO HENRIQUE",
+      "observacao": "",
+      "status": "NOVO / SEM CONTATO",
+      "data_ultimo_status": "2026-12-21",
+      "data_prevista_retirada": "",
+      "data_finalizacao": "",
+      "criado_em": "2026-12-21 12:18:59",
+      "atualizado_em": "2026-12-21 12:18:59",
+      "historico": [
+        {
+          "data_hora": "2026-12-21 12:18:59",
+          "acao": "Nova carga cadastrada",
+          "detalhes": ""
+        }
+      ]
     }
   ],
-  "ultima_atualizacao": "2026-12-21 12:18:58"
+  "ultima_atualizacao": "2026-12-21 12:18:59"
 }
