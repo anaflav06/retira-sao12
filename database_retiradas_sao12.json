@@ -4494,7 +4494,32 @@
           "detalhes": ""
         }
       ]
+    },
+    {
+      "id": "4c763c40-4402-49a0-9426-201b6efe2a71",
+      "data_chegada": "2026-12-23",
+      "awb": "51357703",
+      "telefone_remetente": "Não tem",
+      "telefone_unidade_origem": "",
+      "email_remetente": "",
+      "email_destinatario": "",
+      "email_base_origem": "juliano.neves@voeazul.com.br",
+      "responsavel": "PAULO HENRIQUE",
+      "observacao": "",
+      "status": "NOVO / SEM CONTATO",
+      "data_ultimo_status": "2026-12-23",
+      "data_prevista_retirada": "",
+      "data_finalizacao": "",
+      "criado_em": "2026-12-23 12:04:31",
+      "atualizado_em": "2026-12-23 12:04:31",
+      "historico": [
+        {
+          "data_hora": "2026-12-23 12:04:31",
+          "acao": "Nova carga cadastrada",
+          "detalhes": ""
+        }
+      ]
     }
   ],
-  "ultima_atualizacao": "2026-12-23 12:04:29"
+  "ultima_atualizacao": "2026-12-23 12:04:31"
 }
