@@ -4451,20 +4451,25 @@
       "email_base_origem": "",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "",
-      "status": "NOVO / SEM CONTATO",
-      "data_ultimo_status": "2026-12-22",
+      "status": "RETIRADO",
+      "data_ultimo_status": "2026-12-23",
       "data_prevista_retirada": "",
-      "data_finalizacao": "",
+      "data_finalizacao": "2026-12-23",
       "criado_em": "2026-12-22 12:09:12",
-      "atualizado_em": "2026-12-22 12:09:12",
+      "atualizado_em": "2026-12-23 12:02:11",
       "historico": [
         {
           "data_hora": "2026-12-22 12:09:12",
           "acao": "Nova carga cadastrada",
           "detalhes": ""
+        },
+        {
+          "data_hora": "2026-12-23 12:02:11",
+          "acao": "Carga encerrada",
+          "detalhes": "Status: NOVO / SEM CONTATO → RETIRADO"
         }
       ]
     }
   ],
-  "ultima_atualizacao": "2026-12-23 12:02:09"
+  "ultima_atualizacao": "2026-12-23 12:02:11"
 }
