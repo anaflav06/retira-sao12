@@ -4469,7 +4469,32 @@
           "detalhes": "Status: NOVO / SEM CONTATO → RETIRADO"
         }
       ]
+    },
+    {
+      "id": "07657e43-c8cf-4d89-b301-28835622ac51",
+      "data_chegada": "2026-12-23",
+      "awb": "79827344",
+      "telefone_remetente": "Não tem",
+      "telefone_unidade_origem": "",
+      "email_remetente": "OPSF2@AZULCARGO.COM.BR",
+      "email_destinatario": "",
+      "email_base_origem": "",
+      "responsavel": "PAULO HENRIQUE",
+      "observacao": "",
+      "status": "NOVO / SEM CONTATO",
+      "data_ultimo_status": "2026-12-23",
+      "data_prevista_retirada": "",
+      "data_finalizacao": "",
+      "criado_em": "2026-12-23 12:03:45",
+      "atualizado_em": "2026-12-23 12:03:45",
+      "historico": [
+        {
+          "data_hora": "2026-12-23 12:03:45",
+          "acao": "Nova carga cadastrada",
+          "detalhes": ""
+        }
+      ]
     }
   ],
-  "ultima_atualizacao": "2026-12-23 12:03:44"
+  "ultima_atualizacao": "2026-12-23 12:03:45"
 }
