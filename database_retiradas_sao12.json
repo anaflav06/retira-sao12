@@ -4544,7 +4544,32 @@
           "detalhes": ""
         }
       ]
+    },
+    {
+      "id": "f5eec6ee-b098-4688-9ed7-883250afc1b0",
+      "data_chegada": "2026-12-23",
+      "awb": "08032150",
+      "telefone_remetente": "1128844878",
+      "telefone_unidade_origem": "",
+      "email_remetente": "",
+      "email_destinatario": "",
+      "email_base_origem": "",
+      "responsavel": "PAULO HENRIQUE",
+      "observacao": "",
+      "status": "NOVO / SEM CONTATO",
+      "data_ultimo_status": "2026-12-23",
+      "data_prevista_retirada": "",
+      "data_finalizacao": "",
+      "criado_em": "2026-12-23 12:06:17",
+      "atualizado_em": "2026-12-23 12:06:17",
+      "historico": [
+        {
+          "data_hora": "2026-12-23 12:06:17",
+          "acao": "Nova carga cadastrada",
+          "detalhes": ""
+        }
+      ]
     }
   ],
-  "ultima_atualizacao": "2026-12-23 12:06:15"
+  "ultima_atualizacao": "2026-12-23 12:06:17"
 }
