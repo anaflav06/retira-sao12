@@ -4366,12 +4366,12 @@
       "email_base_origem": "QKK01@AZULCARGO.COM.BR",
       "responsavel": "PAULO HENRIQUE",
       "observacao": "",
-      "status": "CLIENTE AVISADO",
-      "data_ultimo_status": "2026-12-23",
+      "status": "RETIRADO",
+      "data_ultimo_status": "2026-12-29",
       "data_prevista_retirada": "",
-      "data_finalizacao": "",
+      "data_finalizacao": "2026-12-29",
       "criado_em": "2026-12-21 12:18:59",
-      "atualizado_em": "2026-12-23 11:59:46",
+      "atualizado_em": "2026-12-29 14:50:45",
       "historico": [
         {
           "data_hora": "2026-12-21 12:18:59",
@@ -4382,6 +4382,11 @@
           "data_hora": "2026-12-23 11:59:46",
           "acao": "Alteração salva na tabela",
           "detalhes": "Status: NOVO / SEM CONTATO → CLIENTE AVISADO"
+        },
+        {
+          "data_hora": "2026-12-29 14:50:45",
+          "acao": "Carga encerrada",
+          "detalhes": "Status: CLIENTE AVISADO → RETIRADO"
         }
       ]
     },
@@ -4601,5 +4606,5 @@
       ]
     }
   ],
-  "ultima_atualizacao": "2026-12-29 14:50:43"
+  "ultima_atualizacao": "2026-12-29 14:50:45"
 }
